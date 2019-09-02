@@ -1,1 +1,1 @@
-Welcome to the XbsjEarthUI wiki!
+[EarthSDK+XbsjEarthUI最新版(可能不稳定)](http://earthsdk.com/v/last/)
