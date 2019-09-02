@@ -46,17 +46,27 @@ EarthSDK 目录结构树
 
 ## EarthSDK的资源汇总
 
-#### XbsjEarthUI源码地址
+* 使用指南
+    * github https://github.com/cesiumlab/XbsjEarthUI/wiki  
+    * 知乎 https://zhuanlan.zhihu.com/p/80749244  
 
-EarthSDK目前和XbsjEarthUI同步发布，可以在以下地址下载：  
-* github: [https://github.com/cesiumlab/XbsjEarthUI](https://github.com/cesiumlab/XbsjEarthUI)
-* gitee(国内服务器，速度较快): [https://gitee.com/cesiumlab/XbsjEarthUI](https://gitee.com/cesiumlab/XbsjEarthUI)
+* 视景器 https://earthsdk.com/v/last/Apps/Demos/Viewer/index.html  
+* 示例集 https://earthsdk.com/v/last/Apps/Examples/  
 
-#### 近期的版本
+* API文档
+    * EearthSDK API文档 https://earthsdk.com/v/last/XbsjEarth/Documentation/  
+    * Cesium API文档：http://earthsdk.com/c/1.60/Build/Documentation/index.html  
+    * XbsjEarthUI API文档 https://earthsdk.com/v/last/XbsjEarthUI/Documentation/  
 
-* EarthSDK+XbsjEarthUI(最新版，可能不稳定)： [https://earthsdk.com/v/last/](https://earthsdk.com/v/last/)
-* EarthSDK+XbsjEarthUI 1.1.0(2019/9/2): [https://earthsdk.com/v/v1.1.0/](https://earthsdk.com/v/v1.1.0/)
-* EarthSDK+XbsjEarthUI 1.0.1(2019/8/1): [http://earthsdk.com/v/v1.0.1/](http://earthsdk.com/v/v1.0.1/)
+* EarthSDK & XbsjEarthUI 源码地址  
+    * github: https://github.com/cesiumlab/XbsjEarthUI
+    * gitee(国内服务器，速度较快): https://gitee.com/cesiumlab/XbsjEarthUI
+
+* EarthSDK & XbsjEarthUI 近期发布的版本
+    * EarthSDK+XbsjEarthUI(最新版，可能不稳定)： https://earthsdk.com/v/last/
+    * EarthSDK+XbsjEarthUI 1.1.0(2019/9/2): https://earthsdk.com/v/v1.1.0/
+    * EarthSDK+XbsjEarthUI 1.0.1(2019/8/1): http://earthsdk.com/v/v1.0.1/
+
 
 ---
 
