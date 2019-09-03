@@ -8,6 +8,8 @@
 * EarthSDK开发总结
   * [三维应用的响应式设计探索](./三维应用的响应式设计探索)  
   * [示例使用指南](./示例使用指南)  
+  * [泛光特效制作详解](./泛光特效制作详解)  
+
 
 * EarthSDK资源下载
   * [EarthSDK+XbsjEarthUI最新版(可能不稳定)](http://earthsdk.com/v/last/)  
