@@ -4,9 +4,9 @@
 
 为了方便大家使用EarthSDK来创建三维APP，提供了一些方便使用的模板。
 
+![](https://github.com/cesiumlab/EarthSDK-webpack-standalone-vue-App/raw/master/tools/images/preview.jpg)
 
-
-## 模板结合
+## 模板汇总
 
 ### EarthSDK-simple-App
 
