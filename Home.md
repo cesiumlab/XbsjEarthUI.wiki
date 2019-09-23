@@ -5,6 +5,7 @@
 [Cesium的扩展工具包-EarthSDK使用指南3](./Cesium的扩展工具包-EarthSDK使用指南3)  
 [Cesium的扩展工具包-EarthSDK使用指南4](./Cesium的扩展工具包-EarthSDK使用指南4)  
 [Cesium的扩展工具包-EarthSDK使用指南5](./Cesium的扩展工具包-EarthSDK使用指南5)  
+[EarthSDK使用指南6-APP创建模板介绍](./EarthSDK使用指南6-APP创建模板介绍)  
 
 ## EarthSDK开发总结
 [三维应用的响应式设计探索](./三维应用的响应式设计探索)  
