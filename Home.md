@@ -11,6 +11,6 @@
 [示例使用指南](./示例使用指南)  
 [泛光特效制作详解](./泛光特效)  
 
-* EarthSDK资源下载
-  * [EarthSDK+XbsjEarthUI最新版(可能不稳定)](https://earthsdk.com/v/last.zip)  
-  * [EarthSDK+XbsjEarthUI v1.1.13](https://earthsdk.com/v/v1.1.13.zip)  
+## EarthSDK资源下载
+[EarthSDK+XbsjEarthUI最新版(可能不稳定)](https://earthsdk.com/v/last.zip)  
+[EarthSDK+XbsjEarthUI v1.1.13](https://earthsdk.com/v/v1.1.13.zip)  
