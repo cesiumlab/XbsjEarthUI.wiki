@@ -13,4 +13,4 @@
 
 * EarthSDK资源下载
   * [EarthSDK+XbsjEarthUI最新版(可能不稳定)](https://earthsdk.com/v/last.zip)  
-  * [EarthSDK+XbsjEarthUI v1.1.0(2019/9/2)](https://earthsdk.com/v/v1.1.13.zip)  
+  * [EarthSDK+XbsjEarthUI v1.1.13](https://earthsdk.com/v/v1.1.13.zip)  
