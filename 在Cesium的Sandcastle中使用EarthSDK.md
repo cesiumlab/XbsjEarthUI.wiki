@@ -31,3 +31,4 @@ require(['http://127.0.0.1:81/XbsjEarth/XbsjEarth.js'], function () {
 });
 ```
 
+![image](https://user-images.githubusercontent.com/13550568/66894017-febe9280-f021-11e9-8f24-4b2de9ac8fd1.png)
